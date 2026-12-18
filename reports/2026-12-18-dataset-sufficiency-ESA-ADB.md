@@ -15,7 +15,7 @@ The main risks are that anonymization limits physical interpretation and that sm
 
 ## What ESA-ADB is
 
-ESA-ADB is the European Space Agency's official dataset and evaluation framework for anomaly detection in satellite telemetry. It was produced in an 18-month project by Airbus Defence and Space, KP Labs and ESA's European Space Operations Centre (ESOC) ([GitHub README](https://github.com/kplabs-pl/ESA-ADB)). The data is openly available on [Zenodo](https://zenodo.org/records/12528696) under CC BY 3.0 IGO, and the paper was published in DMLR in 2026.
+ESA-ADB is the European Space Agency's official dataset and evaluation framework for anomaly detection in satellite telemetry. It was produced in an 18-month project by Airbus Defence and Space, KP Labs and ESA's European Space Operations Centre (ESOC) ([GitHub README](https://github.com/kplabs-pl/ESA-ADB)). The data is openly available on [Zenodo](https://zenodo.org/records/15237121) under CC BY 3.0 IGO, and the paper was published in DMLR in 2026.
 
 In plain terms: *telemetry* is the sensor readings a satellite sends to the ground (temperature, current, voltage, etc.). The readings of one sensor over time form a *channel*. A *telecommand* is a command sent from the ground to the satellite.
 
@@ -157,7 +157,7 @@ No GPU is needed for data exploration; free cloud GPUs (Google Colab, Kaggle) ar
 ## References
 
 1. Kotowski, K., Haskamp, C., Andrzejewski, J., Ruszczak, B., Nalepa, J., Lakey, D., Collins, P., Martínez-Heras, J., De Canio, G. [European Space Agency Dataset and Benchmark for Real-World Anomaly Detection in Spacecraft Time Series](https://data.mlr.press/assets/pdf/v03-23.pdf). Journal of Data-centric Machine Learning Research (DMLR), 2026. Preprint: [arXiv:2406.17826](https://arxiv.org/abs/2406.17826).
-2. [ESA Anomaly Dataset, version 1.0](https://zenodo.org/records/12528696). Zenodo, 25 June 2024. CC BY 3.0 IGO.
+2. [ESA Anomaly Dataset](https://zenodo.org/records/15237121). Zenodo, 17 April 2025 version. CC BY 3.0 IGO.
 3. [kplabs-pl/ESA-ADB](https://github.com/kplabs-pl/ESA-ADB) GitHub repository and README.
 4. Hundman, K. et al. [Detecting Spacecraft Anomalies Using LSTMs and Nonparametric Dynamic Thresholding](https://arxiv.org/abs/1802.04431). KDD 2018; data description: [khundman/telemanom](https://github.com/khundman/telemanom).
 5. Wu, R., Keogh, E. [Current Time Series Anomaly Detection Benchmarks are Flawed and are Creating the Illusion of Progress](https://arxiv.org/abs/2009.13807v5). IEEE TKDE, 2021.

@@ -34,7 +34,7 @@ Each step of the project is documented in a separate report in the [`reports/`](
 
 ## Dataset
 
-- **ESA-ADB, Mission 1 only.** Data: [Zenodo record 12528695](https://zenodo.org/records/12528695). Code: [github.com/kplabs-pl/ESA-ADB](https://github.com/kplabs-pl/ESA-ADB).
+- **ESA-ADB, Mission 1 only.** Data: [Zenodo record 15237121](https://zenodo.org/records/15237121) (17 April 2025 version). Code: [github.com/kplabs-pl/ESA-ADB](https://github.com/kplabs-pl/ESA-ADB).
 - Mission 1 has about 775 million data points, 76 channels, 698 telecommands and 118 expert-labelled anomalies.
 - Training and testing are both done within Mission 1. Mission 2 is optional, for a later generalization check.
 - We start with **channels 44, 45 and 46**, which are part of ESA's official lightweight subset (channels 41–46).
